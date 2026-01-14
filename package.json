@@ -1,0 +1,25 @@
+{
+  "name": "playwright_agents",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/debasis86/playwright_agents.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/debasis86/playwright_agents/issues"
+  },
+  "homepage": "https://github.com/debasis86/playwright_agents#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.6"
+  },
+  "dependencies": {
+    "node": "^24.12.0"
+  }
+}
