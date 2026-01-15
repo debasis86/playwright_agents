@@ -16,8 +16,10 @@
   },
   "homepage": "https://github.com/debasis86/playwright_agents#readme",
   "devDependencies": {
+    "@cucumber/cucumber": "^12.5.0",
     "@playwright/test": "^1.57.0",
-    "@types/node": "^25.0.6"
+    "@types/node": "^25.0.6",
+    "ts-node": "^10.9.2"
   },
   "dependencies": {
     "node": "^24.12.0"

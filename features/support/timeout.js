@@ -1,0 +1,1 @@
+module.exports = 60000; // 60 seconds
